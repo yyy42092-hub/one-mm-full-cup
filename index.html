@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>差一毫米就满杯</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f3d6c6;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Rounded Mplus 1c", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    #app {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 30%, #fce8dc 0%, #ecc5b0 100%);
+    }
+    #stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      max-width: 460px;
+      max-height: 920px;
+      background: #fcdbc8;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(138, 86, 66, 0.28);
+    }
+    @media (min-width: 520px) {
+      #stage {
+        border-radius: 32px;
+        border: 5px solid #fff6ef;
+        height: min(94vh, 860px);
+        width: calc(min(94vh, 860px) * 9 / 16);
+        max-width: 484px;
+      }
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <canvas id="gameCanvas"></canvas>
+    </div>
+  </div>
+  <script src="./src/audio.js"></script>
+  <script src="./src/levels.js"></script>
+  <script src="./src/game.js"></script>
+</body>
+</html>
